@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Frontend 1</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            font-family: sans-serif;
+        }
+
+        header {
+            background-color: #ffd98d;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 15%;
+            padding: 0 2%;
+        }
+
+        .logo {
+            width: 100px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: space-around;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        .active {
+            font-weight: bold;
+        }
+
+        .active:hover {
+            color: rgb(7, 165, 7);
+            cursor: pointer;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 3% 0;
+            background-color: #fff7e8;
+        }
+
+        .titulo {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            justify-content: space-around;
+            width: 80%;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: #efd094;
+            width: 30%;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .card__img {
+            width: 95%;
+            height: 20rem;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px;
+        }
+
+        .card_preco {
+            font-size: 1.2em;
+            color: green;
+            margin-top: 10px;
+        }
+
+        .card__button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: rgb(6, 129, 6);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .card__button:hover {
+            background-color: rgb(7, 165, 7);
+        }
+
+        footer {
+            background-color: #ffd98d;
+            text-align: center;
+            padding: 10px 0;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <img class="logo" src="assets/logo_pizza.png" alt="Logo da empresa">
+            <ul>
+                <li><a class="active">Home</a></li>
+                <li><a class="active">Menu</a></li>
+                <li><a class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="titulo">
+            <h1>Menu</h1>
+        </section>
+        <section class="cards">
+            <div class="card">
+                <div>
+                    <img class="card__img" src="assets\pizza_calabresa.jpg" alt="logo do produto">
+                    <h3>Pizza Calabresa</h3>
+                    <p>Pizza de calabresa com mussarela</p>
+                </div>
+                <h5 class="card_preco">R$ 45,00</h5>
+                <button class="card__button">Order</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card__img" src="assets/pizza_marguerita.jpg" alt="logo do produto">
+                    <h3>Pizza Margherita</h3>
+                    <p>Pizza de margherita com mussarela e manjericão</p>
+                </div>
+                <h5 class="card_preco">R$ 50,00</h5>
+                <button class="card__button">Order</button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <img class="card__img" src="assets/pizza_pepperoni.jpg" alt="logo do produto">
+                    <h3>Pizza Pepperoni</h3>
+                    <p>Pizza de pepperoni com mussarela e tomate</p>
+                </div>
+                <h5 class="card_preco">R$ 55,00</h5>
+                <button class="card__button">Order</button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2024 pizzaria</p>
+    </footer>
+</body>
+
+</html>
